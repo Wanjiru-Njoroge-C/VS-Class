@@ -1,1 +1,2 @@
 " Hello, my name is Cynthia"
+today I learnt how to use Git in VS Code
